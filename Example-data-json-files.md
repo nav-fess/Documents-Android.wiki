@@ -33,7 +33,7 @@ _domain = eu | sg | info | com | tk_
 ## **PortalRegistrationData.json**
 ```
 {  
-  "domain": {"name_portal", "email":"email_name", "first_name" : "firstname", "last_name": "last name", "p":"your_pass"}}  
+  "domain": {"portal":"name_portal", "email":"email_name", "first_name" : "firstname", "last_name": "last name", "p":"your_pass"}}  
 }  
 ```
 _domain = eu | sg | info |com_
