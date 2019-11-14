@@ -43,21 +43,21 @@ _domain = eu | sg | info | com | tk_
 ## **PersonalLoginData.json**
 ```
 {  
-  "personal1":
- {
- "email":"email_name",
- "p":"pass"
- },  
-  "personal2":
- { 
- "email":"facebook",
- "fblogin":"email_for_facebook",
- "fbp":"pass_facebook"
- },  
-  "personaln":
- {
- "email":"google"
- }  
+ "personal1":
+  {
+   "email":"email_name",
+   "p":"pass"
+  },  
+ "personal2":
+  { 
+   "email":"facebook",
+   "fblogin":"email_for_facebook",
+   "fbp":"pass_facebook"
+  },  
+ "personaln":
+  {
+   "email":"google"
+  }  
 }  
 ```
 
@@ -86,7 +86,8 @@ _domain = eu | sg | info |com_
    {
     "login":"login_name",
     "p":"your_pass"
-  },  
+  }
+ },  
  "domain":
  { "name_storage":
   {
