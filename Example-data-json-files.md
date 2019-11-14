@@ -1,6 +1,6 @@
 ## Examples:
 
-## **CloudLoginDada.json**
+## **CloudLoginData.json**
 ```
 {  
   "cloud":
@@ -14,7 +14,7 @@
 _cloud = owncloud | nextcloud | webdav_
   
 
-## **PortalLoginDaga.json**
+## **PortalLoginData.json**
 ```
 {  
   "domain":
@@ -40,7 +40,7 @@ _cloud = owncloud | nextcloud | webdav_
 _domain = eu | sg | info | com | tk_
 
 
-## **PersonalLoginDaga.json**
+## **PersonalLoginData.json**
 ```
 {  
   "personal1":
@@ -82,12 +82,12 @@ _domain = eu | sg | info |com_
 ```
 {  
   "domain":
- { "name_storage":
-  {
-   "login":"login_name",
-   "p":"your_pass"
+  { "name_storage":
+   {
+    "login":"login_name",
+    "p":"your_pass"
   },  
-  "domain":
+ "domain":
  { "name_storage":
   {
    "portal":"portal_name",
