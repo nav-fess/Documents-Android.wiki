@@ -38,27 +38,72 @@ _cloud = owncloud | nextcloud | webdav_
 } 
 ``` 
 _domain = eu | sg | info | com | tk_
-
-
-## **PersonalLoginData.json**
 ```
 {  
- "personal1":
-  {
-   "email":"email_name",
-   "p":"pass"
-  },  
- "personal2":
-  { 
-   "email":"facebook",
-   "fblogin":"email_for_facebook",
-   "fbp":"pass_facebook"
-  },  
- "personaln":
-  {
-   "email":"google"
-  }  
-}  
+    "enterprise": [  
+        {  
+            "portal": "portal.com",  
+            "login": "login_name",  
+            "pass": "pass"  
+        },  
+        {  
+            "portal": "portal.sg",  
+            "login": "login_name",  
+            "pass": "pass"  
+        },  
+        {  
+            "portal": "portal.eu",  
+            "login": "login_name",  
+            "pass": "pass"  
+        },  
+        {  
+            "portal": "portal.info",  
+            "login": "login_name",  
+            "pass": "pass"  
+        }  
+    ],  
+
+    "personal": [  
+        {  
+            "login": "login_name",  
+            "pass": "pass"  
+        },  
+        ....  
+        {  
+            "login": "login_name",  
+            "pass": "pass"  
+        }  
+    ],  
+
+    "facebook": [  
+        {  
+            "portal": "portal.com",  
+            "login": "login_name",  
+            "pass": "pass"  
+        },  
+        {  
+            "portal": "portal.sg",  
+            "login": "login_name",  
+            "pass": "pass"  
+        },  
+        {  
+            "portal": "portal.eu",  
+            "login": "login_name",  
+            "pass": "pass"  
+        },  
+        {  
+            "portal": "portal.info",  
+            "login": "login_name",  
+            "pass": "pass"  
+        }  
+    ],  
+
+    "google": [  
+        { "portal": "portal.com"  },  
+        { "portal": "portal.sg"   },  
+        { "portal": "portal.eu"   },  
+        { "portal": "portal.info" }  
+]
 ```
 
 
