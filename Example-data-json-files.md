@@ -119,7 +119,7 @@
 {  
     "domain":[  
     {  
-     "portal":"portal_name",  
+     "portal_name":"portal_name",  
      "login":"email_name",  
      "first_name" : "first_name",  
      "last_name": "last_name",  
@@ -128,7 +128,7 @@
     ......
    
     {  
-     "portal":"portal_name",  
+     "portal_name":"portal_name",  
      "login":"email_name",  
      "first_name" : "first_name",  
      "last_name": "last_name",  
@@ -138,7 +138,7 @@
 .....  
     "domain":[  
     {  
-     "portal":"portal_name",  
+     "portal_name":"portal_name",  
      "login":"email_name",  
      "first_name" : "first_name",  
      "last_name": "last_name",  
@@ -147,7 +147,7 @@
     ......  
    
     {  
-     "portal":"name_portal",  
+     "portal_name":"name_portal",  
      "login":"email_name",  
      "first_name" : "first_name",  
      "last_name": "last_name",  
