@@ -3,44 +3,51 @@
 ## **CloudLoginData.json**
 ```
 {  
-  "cloud":
- { 
-  "portal":"portal_name",
-  "login":"login_name",
-  "p":"pass"
- }  
+    "owncloud":[  
+   {   
+    "portal":"portal_name",  
+    "login":"login_name",  
+    "pass":"pass"  
+   },  
+  ....
+  {   
+    "portal":"portal_name",  
+    "login":"login_name",  
+    "pass":"pass"  
+   }  
+  ],  
+ "nextcloud":[  
+ {   
+    "portal":"portal_name",  
+    "login":"login_name",  
+    "pass":"pass"  
+   },  
+  ....  
+  {   
+    "portal":"portal_name",  
+    "login":"login_name",  
+    "pas":"pass"  
+   }  
+  ],  
+ "webdav":[  
+ {   
+    "portal":"portal_name",  
+    "login":"login_name",  
+    "pass":"pass"  
+   },  
+  ....  
+  {   
+    "portal":"portal_name",  
+    "login":"login_name",  
+    "pass":"pass"  
+   }  
+  ]  
 }  
 ```
-_cloud = owncloud | nextcloud | webdav_
-  
-
 ## **PortalLoginData.json**
 ```
-{  
-  "domain":
- { 
-  "portal":"portal_name",
-  "email":"email_name",
-  "p":"pass"
- },  
-  "domain":
- { 
-  "portal":"portal_name",
-  "email":"facebook",
-  "fblogin":"email_for_facebook",
-  "fbp":"pass_facebook"
- },  
-  "domain":
- {
-  "portal":"portal_name",
-  "email":"google"
- }  
-} 
-``` 
-_domain = eu | sg | info | com | tk_
-```
-{  
-    "enterprise": [  
+{    
+    "enterprise": [    
         {  
             "portal": "portal.com",  
             "login": "login_name",  
@@ -110,37 +117,95 @@ _domain = eu | sg | info | com | tk_
 ## **PortalRegistrationData.json**
 ```
 {  
-  "domain":
- {
- "portal":"name_portal",
- "email":"email_name",
- "first_name" : "firstname",
- "last_name": "last name",
- "p":"your_pass"
- }
-}  
+    "domain":[  
+    {  
+     "portal":"portal_name",  
+     "login":"email_name",  
+     "first_name" : "first_name",  
+     "last_name": "last_name",  
+     "pass":"your_pass"  
+    },
+    ......
+   
+    {  
+     "portal":"portal_name",  
+     "login":"email_name",  
+     "first_name" : "first_name",  
+     "last_name": "last_name",  
+     "pass":"your_pass"  
+    }  
+ ],  
+.....  
+    "domain":[  
+    {  
+     "portal":"portal_name",  
+     "login":"email_name",  
+     "first_name" : "first_name",  
+     "last_name": "last_name",  
+     "pass":"your_pass"  
+    },  
+    ......  
+   
+    {  
+     "portal":"name_portal",  
+     "login":"email_name",  
+     "first_name" : "first_name",  
+     "last_name": "last_name",  
+     "pass":"your_pass"  
+    }  
+   ]  
+}    
 ```
-_domain = eu | sg | info |com_
+_domain = eu | sg | info |com_  
 
 
-## **StorageAddData.json**
+## **StorageAddData.json**  
 ```
 {  
-  "domain":
-  { "name_storage":
-   {
-    "login":"login_name",
-    "p":"your_pass"
-  }
- },  
- "domain":
- { "name_storage":
-  {
-   "portal":"portal_name",
-   "login":"login_name",
-   "p":"your_pass"
-  }  
- }
-}
-```  
-_domain = eu | sg | info | com_
+    portal_name:  
+    {  
+     account_data:  
+         {  
+          "login":"email_name",  
+          "pass":"your_pass"  
+	 },  
+     storage_data:[  
+         {  
+          "name":"your_storage_name"  
+          "login":"your_login_name",  
+          "pass":"your_pass_storage"  
+         },  
+         ...  
+     storage_data:[  
+         {  
+          "name":"your_storage_name"  
+          "login":"your_login_name",  
+          "pass":"your_pass_storage"  
+         }  
+       ]  
+     },  
+...  
+portal_name:  
+    {  
+     account_data:  
+         {  
+          "login":"email_name",  
+          "pass":"your_pass"  
+	 },  
+     storage_data:[  
+         {  
+          "name":"your_storage_name"  
+          "login":"your_login_name",  
+          "pass":"your_pass_storage"  
+         },  
+         ...  
+     storage_data:[  
+         {  
+          "name":"your_storage_name"  
+          "login":"your_login_name",  
+          "pass":"your_pass_storage"  
+         }  
+       ]  
+     }  
+}  
+``` 
