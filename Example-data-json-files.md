@@ -120,7 +120,7 @@
     "domain":[  
     {  
      "portal_name":"portal_name",  
-     "login":"email_name",  
+     "login":"email",  
      "first_name" : "first_name",  
      "last_name": "last_name",  
      "pass":"your_pass"  
@@ -129,7 +129,7 @@
    
     {  
      "portal_name":"portal_name",  
-     "login":"email_name",  
+     "login":"email",  
      "first_name" : "first_name",  
      "last_name": "last_name",  
      "pass":"your_pass"  
@@ -139,7 +139,7 @@
     "domain":[  
     {  
      "portal_name":"portal_name",  
-     "login":"email_name",  
+     "login":"email",  
      "first_name" : "first_name",  
      "last_name": "last_name",  
      "pass":"your_pass"  
@@ -148,7 +148,7 @@
    
     {  
      "portal_name":"name_portal",  
-     "login":"email_name",  
+     "login":"email",  
      "first_name" : "first_name",  
      "last_name": "last_name",  
      "pass":"your_pass"  
@@ -162,50 +162,46 @@ _domain = eu | sg | info |com_
 ## **StorageAddData.json**  
 ```
 {  
-    portal_name:  
-    {  
-     account_data:  
-         {  
-          "login":"email_name",  
-          "pass":"your_pass"  
-	 },  
-     storage_data:[  
-         {  
-          "name":"your_storage_name"  
-          "login":"your_login_name",  
-          "pass":"your_pass_storage"  
-         },  
-         ...  
-     storage_data:[  
-         {  
-          "name":"your_storage_name"  
-          "login":"your_login_name",  
-          "pass":"your_pass_storage"  
-         }  
-       ]  
+  "portal_name": {  
+    "account_data": {  
+      "login":"email",  
+      "pass":"your_pass"  
+    },  
+    "storage_data":[  
+      {  
+        "name":"your_storage_name"  
+        "login":"your_login_name",  
+        "pass":"your_pass_storage"  
+      },  
+      ...
+      "storage_data":  
+      {  
+      "name":"your_storage_name"  
+      "login":"your_login_name",  
+      "pass":"your_pass_storage"  
+      }  
+    ]  
+  },  
+  ...  
+  "portal_name":{  
+    "account_data":{  
+      "login":"email",  
+      "pass":"your_pass"  
+    },  
+    "storage_data":[  
+     {  
+       "name":"your_storage_name",  
+       "login":"your_login_name",  
+       "pass":"your_pass_storage"  
      },  
-...  
-portal_name:  
-    {  
-     account_data:  
-         {  
-          "login":"email_name",  
-          "pass":"your_pass"  
-	 },  
-     storage_data:[  
-         {  
-          "name":"your_storage_name"  
-          "login":"your_login_name",  
-          "pass":"your_pass_storage"  
-         },  
-         ...  
-     storage_data:[  
-         {  
-          "name":"your_storage_name"  
-          "login":"your_login_name",  
-          "pass":"your_pass_storage"  
-         }  
-       ]  
+     ...  
+     "storage_data":  
+     {  
+       "name":"your_storage_name",  
+       "login":"your_login_name",  
+       "pass":"your_pass_storage"  
      }  
+   ]  
+  }  
 }  
 ``` 
