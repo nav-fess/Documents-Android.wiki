@@ -94,15 +94,19 @@
     ],  
 
     "google": [  
-        {  
+        {  "portal": "portal.com",  
             "login": "login_name",  
             "pass": "pass"  
         },
-        {  
+        {  "portal": "portal.sg",  
             "login": "login_name",  
             "pass": "pass"  
         },
-        {  
+        {  "portal": "portal.eu",  
+            "login": "login_name",  
+            "pass": "pass"  
+        },
+        {  "portal": "portal.info",  
             "login": "login_name",  
             "pass": "pass"  
         }    
