@@ -40,8 +40,8 @@
     "portal":"portal_name",  
     "login":"login_name",  
     "pass":"pass"  
-   }  
-  ]  
+  }  
+ ]  
 }  
 ```
 ## **PortalLoginData.json**
@@ -65,18 +65,6 @@
         },  
         {  
             "portal": "portal.info",  
-            "login": "login_name",  
-            "pass": "pass"  
-        }  
-    ],  
-
-    "personal": [  
-        {  
-            "login": "login_name",  
-            "pass": "pass"  
-        },  
-        ....  
-        {  
             "login": "login_name",  
             "pass": "pass"  
         }  
@@ -106,13 +94,70 @@
     ],  
 
     "google": [  
-        { "portal": "portal.com"  },  
-        { "portal": "portal.sg"   },  
-        { "portal": "portal.eu"   },  
-        { "portal": "portal.info" }  
-]
+        {  
+            "login": "login_name",  
+            "pass": "pass"  
+        },
+        {  
+            "login": "login_name",  
+            "pass": "pass"  
+        },
+        {  
+            "login": "login_name",  
+            "pass": "pass"  
+        }    
+    ]
+}
 ```
+## **PersonalLoginData.json**
+```
+{    
+    "personal": [  
+        {  
+            "login": "login_name",  
+            "pass": "pass"  
+        },  
+        ....  
+        {  
+            "login": "login_name",  
+            "pass": "pass"  
+        }  
+    ],  
 
+    "facebook": [  
+        {  
+            "login": "login_name",  
+            "pass": "pass"  
+        },  
+        {  
+            "login": "login_name",  
+            "pass": "pass"  
+        },  
+        {  
+            "login": "login_name",  
+            "pass": "pass"  
+        },  
+        {  
+            "login": "login_name",  
+            "pass": "pass"  
+        }  
+    ],  
+
+    "google": [  
+        {  
+            "login": "login_name",  
+            "pass": "pass"  
+        },
+        {  
+            "login": "login_name",  
+            "pass": "pass"  
+        },
+        {  
+            "login": "login_name",  
+            "pass": "pass"  
+        }    
+    ]
+```
 
 ## **PortalRegistrationData.json**
 ```
