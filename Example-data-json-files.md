@@ -254,7 +254,7 @@ _domain = eu | sg | info |com_
   }  
 }  
 ``` 
-## **roles.json**  
+## **Roles.json**  
 ```
 {  
   "url": "example.onlyoffice.com",  
