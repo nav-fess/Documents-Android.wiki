@@ -254,3 +254,21 @@ _domain = eu | sg | info |com_
   }  
 }  
 ``` 
+## **roles.json**  
+```
+{  
+  "url": "example.onlyoffice.com",  
+  "accounts": [  
+    {  
+      "login": "testadmin@example.com",  
+      "pass": "somepass",  
+      "role": "admin"  
+    },  
+    {  
+      "login": "testguest@example.com",  
+      "pass": "somepass",  
+      "role": "guest"  
+    }  
+  ]  
+}  
+``` 
